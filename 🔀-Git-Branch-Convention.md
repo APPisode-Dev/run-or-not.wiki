@@ -1,4 +1,4 @@
-# 🌿 Git Branch 전략
+# 🌿 Git Branch Convention
 
 팀의 일관된 Git 사용을 위한 **브랜치 네이밍 규칙** 가이드입니다.
 
