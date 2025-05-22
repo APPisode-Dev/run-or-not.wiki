@@ -14,7 +14,6 @@
 | `refactor`  | 리팩토링                   | `refactor/30`    |
 | `chore`  | 빌드, 설정, 의존성 관리 등 | `chore/41`          |
 | `docs`   | 문서 수정 및 추가          | `docs/50`           |
-| `merge`   | merge 작업만 일어날 경우          | `merge: 내용`           |
 
 ---
 
